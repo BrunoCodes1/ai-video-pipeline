@@ -1,0 +1,54 @@
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+secrets*
+*credentials*
+speko_all.json
+voice_test/
+
+# Media and generated assets
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.ogg
+*.flac
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.psd
+*.zip
+*.blend
+*.fbx
+*.glb
+*.gltf
+
+# Third-party packs and models
+models/
+assets/
+sfx/
+
+# Build output and working folders
+frames/
+frames2/
+preview/
+stills/
+renders/
+vo/
+bin/
+obj/
+*.log
+*.err
+check*.png
+mix*.wav
+
+# Backups and OS files
+*.bak
+Thumbs.db
+.DS_Store
+.vscode/

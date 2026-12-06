@@ -1,0 +1,103 @@
+# Ep06 final: The Parasite That Replaces Your Tongue.  0|scene|caption|text|gap
+# One fish, one parasite, one straight line of time. Drafted by a Haiku writing agent (script_haiku.txt),
+# then fact-checked, trimmed and cued. "# mood:" lines drive the music and the narrator's pace.
+# mood: horror
+0|p7_open|SOMETHING IS IN YOUR MOUTH|Something is in your {drop}mouth.|0.3
+0|p7_open||It is clamped where your tongue should be, and it is watching the water through your teeth.|0.7
+0|p7_open||Losing your tongue is not the worst of it. Wait until its {boom}young come out of your mouth.|0.8
+# mood: unease
+0|p7_hunt||It started weeks ago.|1.1
+0|p7_hunt||Far away, in dim water, a newborn louse leaves its mother's pouch.|0.8
+0|p7_hunt||It is tiny. Its eyes are large and clear, and it can see well.|0.6
+0|p7_hunt||Nobody feeds it. Nobody guides it. It has one job, and that is to find a {shimmer}fish.|0.8
+0|p7_hunt||For something that small, the sea is enormous. It swims anyway.|0.8
+0|p7_hunt||Then it sees a shape. Huge. Red. Moving {drop}slowly.|1.2
+0|p7_hunt||@3.2|0.3
+# mood: calm
+0|p7_reef||You are a spotted rose snapper, and this morning the reef is bright and calm.|1.0
+0|p7_reef||The water is warm. The coral is gold and red. You eat, you rest, you drift along the edge of the reef.|0.6
+0|p7_reef||Nothing is wrong.|0.8
+# mood: creeping
+0|p7_dusk||As the light fades, you settle beside a shelf of coral.|0.9
+0|p7_dusk||The water grows cool and grey. You hang there, barely moving.|0.6
+0|p7_dusk||Something drifts toward you, very slowly. A {shimmer}speck. Then a little closer.|1.0
+0|p7_dusk||You do not look up. Why would you? It is smaller than anything you have ever feared.|0.9
+0|p7_dusk||@3|0.3
+# mood: dread
+0|p7_gills||It finds the gap under your gill cover, and it {skitter}squeezes in.|1.0
+0|p7_gills||You feel a small pressure, and then nothing.|0.8
+0|p7_gills||It is only a speck. You do not even turn.|0.8
+0|p7_gills||@2.6|0.3
+# mood: unease
+0|p7_inside||Inside, the red feathers of your gills move with every breath you take.|0.9
+0|p7_inside||It settles among them. It holds on tight. It waits.|0.7
+0|p7_inside||Each day you swim, and each day it is a little {creak}bigger.|0.9
+0|p7_inside||Sometimes you feel it. A small itch, in the one place you can never reach.|1.0
+0|p7_inside||And then you forget again.|0.9
+# mood: horror
+0|p7_change||Then it {drop}changes.|1.0
+0|p7_change||It arrived as a male. Now its body is shifting, slowly, into something else.|1.0
+0|p7_change||@2.8|0.3
+0|p7_change||She is a female now. Larger. And she is {boom}ready.|0.9
+# mood: creeping
+0|p7_crawl||She crawls forward, over the soft flesh, toward the base of your tongue.|0.9
+0|p7_crawl||You feel her {skitter}move, and you do not know what she is.|0.8
+0|p7_crawl||You cannot reach her. You have no hands.|0.8
+0|p7_crawl||Closer.|0.9
+0|p7_crawl||@2.2|0.3
+# mood: dread
+0|p7_clamp||She reaches your tongue.|0.9
+0|p7_clamp|IT GRIPS YOUR TONGUE|Her claws close around the base of it, and they {squelch}do not let go.|0.6
+0|p7_clamp||She cuts off the blood supply.|0.9
+0|p7_clamp||Your tongue is still there. For now.|1.0
+0|p7_clamp||You open your mouth wide. You shake your head. She holds on.|1.0
+# mood: sorrow
+0|p7_wither||Slowly, it begins to pale.|1.0
+0|p7_wither||It shrinks. It goes grey and soft.|0.8
+0|p7_wither||Day after day there is less of it, and your mouth feels wrong.|0.8
+0|p7_wither||You try to eat, and every bite feels strange.|0.9
+0|p7_wither||@1.4|0.4
+0|p7_wither||Then, one day, it {hit}falls away.|0.5
+# mood: horror
+0|p7_replace||Where your tongue was, she {squelch}settles. She fits the space.|1.2
+0|p7_replace||And now, when you move your mouth, she moves with it.|0.8
+0|p7_replace|SHE IS YOUR TONGUE NOW|She is your tongue {slam}now.|0.9
+# mood: unease
+0|p7_eat||You are hungry, so you hunt.|1.0
+0|p7_eat||A shrimp drifts past. You catch it, and you pull it in.|0.7
+0|p7_eat||You {squelch}press it against her, and she holds it there, just as a tongue would.|0.8
+0|p7_eat||No other parasite is known to replace an organ and do its job.|1.0
+0|p7_eat||@2.4|0.3
+# mood: hollow
+0|p7_nights||Days pass. Then weeks.|1.0
+0|p7_nights||And here is the strange part. You usually live.|0.8
+0|p7_nights||You keep eating. You keep swimming. You keep settling beside the coral at dusk.|0.8
+0|p7_nights||Some days you almost forget her. Then, deep in your mouth, something {skitter}moves.|1.0
+0|p7_nights||She is still there. She will very likely stay for the rest of your {creak}life.|1.0
+# mood: unease
+0|p7_mate||And she is not alone. Behind her, on your gills, there is a smaller {skitter}male.|1.0
+0|p7_mate||He waits there, close to her, in the red shadow of your gills.|0.7
+0|p7_mate||They probably mate there, just behind your mouth.|0.8
+# mood: dread
+0|p7_brood||Under her body, a pouch begins to {creak}fill.|1.0
+0|p7_brood||Inside it, the young are growing, row after row.|0.7
+0|p7_brood||Too many to count.|0.8
+0|p7_brood||She carries them all day, and all night. In your mouth.|0.8
+0|p7_brood||You have no idea what is coming. Not yet.|1.1
+# mood: silence
+0|p7_release||@2.2|0.4
+# mood: horror
+0|p7_release|THE YOUNG COME OUT|One {sonar}burst, then another. A {boom}cloud of young pours out of your mouth.|0.3
+0|p7_release||They fill the water in front of you, a glittering storm of tiny eyes.|0.8
+0|p7_release||They do not stay with you. They scatter in every direction.|0.9
+0|p7_release||@3.4|0.3
+# mood: dread
+0|p7_drift||One of them drifts away, toward another part of the reef.|1.0
+0|p7_drift||It swims slowly, searching, with its big eyes open.|0.7
+0|p7_drift||Somewhere out there, another snapper is settling beside the coral.|0.9
+0|p7_drift||And it is about to feel a very small {drop}pressure at its gills.|0.9
+# mood: hollow
+0|p7_end||This one cannot take over a human. The worst it can do to you is pinch.|1.4
+0|p7_end||@0.4|0.2
+0|p7_end||Could you live with it in your mouth? Tell me in the comments.|1.2
+0|p7_end||@8|0.3
