@@ -68,7 +68,7 @@ Then, from an example folder (for example `examples/long_video_ep06`):
 .\build.ps1 -Encode      # final encode with bloom, grade and loudness
 ```
 
-I checked that all of ngine/ compiles in this cleaned copy, but I have not rendered a full video from it on a fresh machine. The code is what ran on the original project, with only relative paths adjusted for the new folder layout.
+I checked that all of `engine/` compiles in this cleaned copy, but I have not rendered a full video from it on a fresh machine. The code is what ran on the original project, with only relative paths adjusted for the new folder layout.
 
 ## What is automated and what is manual
 
