@@ -2,7 +2,7 @@
 
 A one-person, AI-assisted workflow that turns a topic into a finished, narrated, animated YouTube video, with written quality rules and human review steps before anything is published. It was built for a small science and deep-sea channel, *AboveAndBelowEarth*, and this repo is the cleaned-up code and rules behind it.
 
-**Example output:** a finished Short made with this pipeline: _link to be added_
+**Example output:** the channel's videos and Shorts: [youtube.com/@AboveAndBelowEarth](https://www.youtube.com/@AboveAndBelowEarth)
 
 > This is a working project from a real channel, shared as a portfolio piece. It is not a polished product. See "What is not included" and "Limits" below.
 
