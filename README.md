@@ -2,7 +2,14 @@
 
 A one-person, AI-assisted workflow that turns a topic into a finished, narrated, animated YouTube video, with written quality rules and human review steps before anything is published. It was built for a small science and deep-sea channel, *AboveAndBelowEarth*, and this repo is the cleaned-up code and rules behind it.
 
-**Example output:** the channel's videos and Shorts: [youtube.com/@AboveAndBelowEarth](https://www.youtube.com/@AboveAndBelowEarth)
+**Example output:**
+
+- [AboveAndBelowEarth](https://www.youtube.com/@AboveAndBelowEarth): space and deep-sea science. The code in this repo is from this channel.
+- [AllThingzBall](https://www.youtube.com/@AllThingzBall): animated football stories and quizzes, made with a similar Claude Code workflow.
+
+**Results:** about 49,000 views across the two channels (public counts on 7 December 2026; both channels were under two weeks old).
+
+**How much is Claude:** Claude Code writes the scripts, builds the visuals and sound, plans the schedule, and does much of the publishing work in YouTube Studio through browser automation. I set the direction, approve samples and publishing, and pick the files to upload.
 
 > This is a working project from a real channel, shared as a portfolio piece. It is not a polished product. See "What is not included" and "Limits" below.
 
@@ -15,7 +22,7 @@ A one-person, AI-assisted workflow that turns a topic into a finished, narrated,
 5. **Sound.** Music, ambience and sound effects are generated in code (`engine/AabeAudio.cs` and the `AbScore*.cs` files), then mixed under the voice with automatic ducking.
 6. **Encode.** FFmpeg adds bloom, grade and film grain, normalises loudness to about -14 LUFS, and encodes H.264 (`engine/post.ps1`).
 7. **Thumbnails and upload pack.** Thumbnail variants are rendered by code. Title options, description (with AI-voice disclosure), pinned comment and playlist are written into an upload pack.
-8. **Upload and checks.** A person uploads in YouTube Studio, waits for processing and checks, publishes, and verifies the saved details.
+8. **Upload and checks.** A person picks the file in YouTube Studio. Claude fills in the details, waits for the checks, schedules or publishes once a person approves, and verifies what saved.
 
 ## Tools used at each step
 
@@ -28,7 +35,7 @@ A one-person, AI-assisted workflow that turns a topic into a finished, narrated,
 | Audio | Generated in code (`AabeAudio.cs`) |
 | Encoding | FFmpeg, NVIDIA NVENC hardware encoding |
 | Optional encode for some Shorts | Blender (`encode_short.py`) |
-| Upload and A/B tests | YouTube Studio, driven by a person (with browser automation help) |
+| Upload, scheduling and A/B tests | YouTube Studio, with browser automation and human approval |
 
 ## Quality rules and human review
 
@@ -72,8 +79,8 @@ I checked that all of `engine/` compiles in this cleaned copy, but I have not re
 
 ## What is automated and what is manual
 
-- **Automated:** script drafting, voice generation, frame rendering, music and effects, mixing, encoding, thumbnails, upload-pack text.
-- **Manual:** choosing topics, approving scripts and samples, watching every video, picking files in the upload dialog, publishing, and reviewing results.
+- **Automated:** script drafting, voice generation, frame rendering, music and effects, mixing, encoding, thumbnails, upload-pack text, filling in upload details and scheduling.
+- **Manual:** choosing topics, approving scripts, samples and publishing, watching every video, picking files in the upload dialog, and reviewing results.
 
 ## Repository layout
 
@@ -89,5 +96,5 @@ Video, audio and image files, third-party model and asset packs, sound-effect bu
 ## Limits
 
 - Windows only as written. The rendering code uses GDI+ and PowerShell.
-- No performance or audience numbers are claimed here.
+- The view count above is a snapshot of a very new project, not a claim about revenue or growth.
 - Voices are AI-generated and are disclosed as such on every video.
