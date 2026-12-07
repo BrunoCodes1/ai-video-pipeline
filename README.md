@@ -7,7 +7,7 @@ A one-person, AI-assisted workflow that turns a topic into a finished, narrated,
 - [AboveAndBelowEarth](https://www.youtube.com/@AboveAndBelowEarth): space and deep-sea science. The code in this repo is from this channel.
 - [AllThingzBall](https://www.youtube.com/@AllThingzBall): animated football stories and quizzes, made with a similar Claude Code workflow.
 
-**Results:** about 49,000 views across the two channels (public counts on 7 December 2026; both channels were under two weeks old).
+**Results:** closing in on 100,000 views across my channels, in the span of around a week (as of early December 2026).
 
 **How much is Claude:** Claude Code writes the scripts, builds the visuals and sound, plans the schedule, and does much of the publishing work in YouTube Studio through browser automation. I set the direction, approve samples and publishing, and pick the files to upload.
 
